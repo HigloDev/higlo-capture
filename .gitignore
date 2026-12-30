@@ -1,0 +1,15 @@
+
+/target/
+/dist/
+/verification/
+/.research/
+*.pdb
+*.exe
+*.zip
+*.local.json
+.env
+.env.*
+__pycache__/
+*.py[cod]
+vision.json
+preferences.json
